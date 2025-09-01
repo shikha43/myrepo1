@@ -1,0 +1,2 @@
+use echo to create a text file in windows cli
+
